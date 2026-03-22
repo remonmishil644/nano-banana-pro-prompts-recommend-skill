@@ -17,6 +17,13 @@
       "skills": [
         "./"
       ]
+    },
+    {
+      "name": "claude-mem",
+      "description": "Claude memory plugin for persisting context and preferences across sessions",
+      "source": "https://github.com/anthropics/claude-mem",
+      "strict": false,
+      "skills": []
     }
   ]
 }
